@@ -1,0 +1,14 @@
+codecarbon
+datasets
+huggingface-hub
+# ipykernel
+# matplotlib
+# openai
+pandas
+peft
+# pytorch
+transformers
+trl
+# on cluster: install unsloth WITHOUT dependencies (so it doesn't try to touch torch) 
+# pip install --no-deps unsloth
+# unsloth
